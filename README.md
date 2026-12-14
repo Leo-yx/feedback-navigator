@@ -1,2 +1,27 @@
-# feedback-navigator
-Find verified official feedback channels, draft a message, and hand off to the user.
+# 反馈直达 · Feedback Navigator
+
+一句话找到该找谁，拿到有出处的官方反馈入口，以及一份自己能改、能决定是否发出的草稿。
+
+> 例（虚构）：“中国海洋大学西海岸校区某栋学生公寓的洗手台一直没设热水，我想提个改善建议。”
+
+先走校方「我要建议」，而不是把未安装的设备当成坏了来报修。会给出[校方服务指南](https://xhaxqyg.ouc.edu.cn/ywt/list.htm)和入口，标明校园账号登录、登录后能否匿名未核实。不会发送任何真实反馈。
+
+## 使用
+
+1. 从本仓库的 Release 下载源码压缩包，解压后将包含 `SKILL.md` 的目录命名为 `feedback-navigator`。
+2. 把该目录整体放入 Agent 的 Skills 目录。以 Codex 为例，可放在个人 `~/.agents/skills/` 下，随后用 `$feedback-navigator` 试一句。能读文件但不支持自动调用的 Agent，也可直接让它按 `SKILL.md` 执行。
+3. 在线核验需要搜索和网页读取；没有浏览器仍可交付入口、出处和复制稿。预填须满足[交接条件](references/handoff.md)，用户始终自己点击提交。Skill 约束依赖 Agent 遵守，不是浏览器权限隔离；离线模拟不代表某个真实网站的预填已经验证。
+
+## 内置什么
+
+- 三条有官方来源的起点：海大西海岸、清华学生社区（特定报修范围）、青岛非紧急 12345。其他机构从官方来源现查，找不到就停。
+- 可机读的公开[渠道索引](references/registry.json)、[试跑用例](tests/scenarios.md)和不联网的[模拟预填页](examples/mock-feedback.html)。
+- 本地检查：`python3 -m unittest discover -s tests -v`。不需要第三方 Python 库。测试检查包结构与离线不变量，不等于核验今日渠道或任何平台的登录后行为。
+
+个人开源项目，与列出的学校、政府部门无隶属关系。不处理紧急事件。不采集个人资料，不内置账户，也不代提交。公开入口可能改版，请以机构官网为准。
+
+## 贡献
+
+只添加能从机构官网核对的**公共**渠道；提供地区、事项范围、官方证据、核验日期和登录/可见性的已知状态。不要上传用户对话、真实截图、工单、登录数据或私人联系方式。模拟场景请明确标注为虚构。
+
+MIT 许可。公开机构链接仅供导航，外部页面内容不属于本仓库许可范围。

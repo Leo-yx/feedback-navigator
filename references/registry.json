@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "channels": [
+    {
+      "id": "ouc-west-coast",
+      "institution": "中国海洋大学",
+      "scope": "西海岸校区",
+      "channel": "西海岸校区综合管理服务系统",
+      "kind": "web",
+      "entry": "https://wservice.ouc.edu.cn/",
+      "source": "https://xhaxqyg.ouc.edu.cn/ywt/list.htm",
+      "evidence": "public-entry",
+      "checked_on": "2026-12-14",
+      "categories": [
+        "报修",
+        "建议",
+        "投诉",
+        "咨询"
+      ],
+      "login": "required",
+      "recipient_anonymity": "unknown",
+      "notes": "官方指南确认综合服务与校园账号；仅打开公开入口，未访问登录后表单。"
+    },
+    {
+      "id": "tsinghua-student-community",
+      "institution": "清华大学",
+      "scope": "学生社区；设备类报修按官方指南的分流项处理",
+      "channel": "学生社区管理服务中心《大学生活须知》报修指引",
+      "kind": "official-guide",
+      "entry": "https://www.tsinghua.edu.cn/xssqglfwzx/info/1043/1176.htm",
+      "source": "https://www.tsinghua.edu.cn/xssqglfwzx/info/1043/1176.htm",
+      "evidence": "official-guide",
+      "checked_on": "2026-12-14",
+      "categories": [
+        "报修"
+      ],
+      "login": "unknown",
+      "recipient_anonymity": "unknown",
+      "notes": "特定设备有单独的报修方式；不能把指南页认作表单，也不能扩大到一般投诉。"
+    },
+    {
+      "id": "qingdao-12345",
+      "institution": "青岛市12345政务服务便民热线",
+      "scope": "青岛市非紧急政务服务诉求",
+      "channel": "青岛市12345政务服务便民热线",
+      "kind": "phone",
+      "entry": "12345",
+      "source": "https://www.qingdao.gov.cn/zwgk/xxgk/bgt/ywfl/zwrx/202104/t20210426_3094783.shtml",
+      "evidence": "official-guide",
+      "checked_on": "2026-12-14",
+      "categories": [
+        "咨询",
+        "建议",
+        "投诉",
+        "非紧急求助"
+      ],
+      "login": "not-applicable",
+      "recipient_anonymity": "unknown",
+      "notes": "官方更名公告确认全称、号码与非紧急适用范围。此记录只推荐拨号；公告是公开只读证据，不是网上受理入口。青岛政务网部分说明页会从 HTTPS 跳到 HTTP，不在此类页面输入资料。未拨打、不承诺匿名。"
+    }
+  ]
+}
